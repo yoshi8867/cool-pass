@@ -1,0 +1,11 @@
+# Render 배포 설정. 꿀메신저의 중계 서버(relay/)를 무료 요금제로 띄운다.
+# 각자 이 저장소를 포크한 뒤 Render 의 [New +] → [Blueprint] 에서 본인 포크를 고른다.
+services:
+  - type: web
+    name: cooler-relay
+    runtime: python
+    plan: free
+    rootDir: relay
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
+    healthCheckPath: /health
