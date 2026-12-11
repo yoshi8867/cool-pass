@@ -24,6 +24,11 @@
   th { text-align: center; font-weight: bold; }
   td.c { text-align: center; white-space: nowrap; }
   a { color: #000; }
+  a.url { color: #0645ad; text-decoration: underline; }
+  sup.fn { font-size: 7.5pt; line-height: 0; }
+  sup.fn a { color: #0645ad; text-decoration: none; padding: 0 0.3mm; }
+  tr:target td { background: #fff3b0; }
+  .back { color: #0645ad; text-decoration: none; margin-left: 1mm; }
   .meta td:first-child { width: 28mm; text-align: center; }
   .toc { list-style: none; padding-left: 0; }
   .toc ul { list-style: none; padding-left: 6mm; }
@@ -37,6 +42,7 @@
     h2, h3, h4 { break-after: avoid; }
     tr { break-inside: avoid; }
     a { text-decoration: none; }
+    .back { display: none; }
   }
 </style>
 </head>
@@ -47,12 +53,12 @@
 <table class="meta">
   <tr><td>작성일</td><td>2026-12-11</td></tr>
   <tr><td>대상</td><td>쿨메신저를 쓰는 교사</td></tr>
-  <tr><td>받는 곳</td><td>모든 설치 파일: https://github.com/yoshi8867/cool-pass/releases/latest (아래에서 「배포 화면」이라 부릅니다. 계정 없이 받을 수 있습니다.)</td></tr>
+  <tr><td>받는 곳</td><td>모든 설치 파일: <a class="url" href="https://github.com/yoshi8867/cool-pass/releases/latest">https://github.com/yoshi8867/cool-pass/releases/latest</a> (아래에서 「배포 화면」<sup class="fn" id="r1"><a href="#g1">1)</a></sup>이라 부릅니다. 계정 없이 받을 수 있습니다.)</td></tr>
   <tr><td>주의</td><td>프로그램이 바뀌면 화면의 글자가 이 문서와 다를 수 있습니다.</td></tr>
 </table>
 
 <h2>1. 먼저 고르세요</h2>
-<p>교무실 PC의 쿨메신저로 오는 쪽지를 휴대전화에서 보는 방법이 두 가지 있습니다. 하나만 고르면 됩니다.</p>
+<p>교무실 PC<sup class="fn" id="r2"><a href="#g2">2)</a></sup>의 쿨메신저로 오는 쪽지를 휴대전화에서 보는 방법이 두 가지 있습니다. 하나만 고르면 됩니다.</p>
 
 <div class="choice">
   <a href="#recv"><b>가. 수신만 하는 버전 설치하기 (간단함)</b>받은 쪽지를 디스코드 알림으로 봅니다. 회신은 안 됩니다. 프로그램: 쿨패스. → 3항</a>
@@ -60,11 +66,11 @@
 </div>
 
 <table>
-  <tr><th style="width:26mm">구분</th><th>가. 수신만 (쿨패스)</th><th>나. 회신도 (꿀메신저)</th></tr>
+  <tr><th style="width:26mm">구분</th><th>가. 수신만 (쿨패스<sup class="fn" id="r3"><a href="#g3">3)</a></sup>)</th><th>나. 회신도 (꿀메신저<sup class="fn" id="r4"><a href="#g4">4)</a></sup>)</th></tr>
   <tr><td>휴대전화에서 할 수 있는 일</td><td>받은 쪽지의 보낸 사람, 제목, 본문, 수신자, 첨부 파일 이름 보기</td><td>받은 쪽지·보낸 쪽지 보기, 새 쪽지 발송, 회신, 전달, 첨부 파일 받기, 조직도와 접속 상태, 교사 시간표</td></tr>
-  <tr><td>휴대전화</td><td>안드로이드, 아이폰 (디스코드 앱이 깔리면 됨)</td><td>안드로이드 8.0 이상, 64비트(arm64). 아이폰은 안 됩니다.</td></tr>
-  <tr><td>새로 만드는 계정</td><td>디스코드 1개 (있으면 그대로)</td><td>깃헙 1개, Render 1개 (본인의 중계 서버를 만들기 위해)</td></tr>
-  <tr><td>설치 단계</td><td>PC에서 8단계</td><td>중계 서버 7단계(처음 한 번), 휴대전화 3단계, PC 7단계, 연동 4단계, 알림 2단계</td></tr>
+  <tr><td>휴대전화</td><td>안드로이드, 아이폰 (디스코드<sup class="fn" id="r5"><a href="#g5">5)</a></sup> 앱이 깔리면 됨)</td><td>안드로이드 8.0 이상, 64비트(arm64). 아이폰은 안 됩니다.</td></tr>
+  <tr><td>새로 만드는 계정</td><td>디스코드 1개 (있으면 그대로)</td><td>깃헙<sup class="fn" id="r6"><a href="#g6">6)</a></sup> 1개, Render<sup class="fn" id="r7"><a href="#g7">7)</a></sup> 1개 (본인의 중계 서버<sup class="fn" id="r8"><a href="#g8">8)</a></sup>를 만들기 위해)</td></tr>
+  <tr><td>설치 단계</td><td>PC에서 8단계</td><td>중계 서버 7단계(처음 한 번), 휴대전화 3단계, PC 7단계, 연동<sup class="fn" id="r9"><a href="#g9">9)</a></sup> 4단계, 알림 2단계</td></tr>
   <tr><td>쪽지가 지나는 곳</td><td>쪽지 전문이 디스코드로 가서 디스코드 대화방에 남습니다.</td><td>PC와 휴대전화만 아는 열쇠로 암호화되어 본인의 중계 서버를 지나갑니다. 서버는 내용을 저장하지 않습니다.</td></tr>
   <tr><td>주요 한계</td><td>회신·발송 안 됨. 첨부 파일은 이름만. 설문 쪽지는 안내 문구만.</td><td>제목 30자까지. 첨부 파일 50MB까지. 첨부를 받으면 그 쪽지는 쿨메신저에서 읽음으로 바뀝니다.</td></tr>
 </table>
@@ -82,7 +88,7 @@
 <table>
   <tr><th style="width:8mm">번호</th><th>내용</th></tr>
   <tr><td class="c">1</td><td>쪽지에는 학생과 교직원의 개인정보가 들어 있습니다. 두 방법 모두 쪽지 내용을 학교 밖으로 내보내는 프로그램입니다. 소속 학교의 정보보안 지침에 맞는지는 설치하는 사람이 확인합니다.</td></tr>
-  <tr><td class="c">2</td><td>디스코드 웹훅 주소, 꿀메신저의 연동 QR과 연동 링크, 에이전트 연동 QR은 열쇠입니다. 사진으로 남기지 않고, 화면 공유나 메신저로 다른 사람에게 보이지 않습니다.</td></tr>
+  <tr><td class="c">2</td><td>디스코드 웹훅<sup class="fn" id="r10"><a href="#g10">10)</a></sup> 주소, 꿀메신저의 연동 QR과 연동 링크, 에이전트 연동 QR은 열쇠입니다. 사진으로 남기지 않고, 화면 공유나 메신저로 다른 사람에게 보이지 않습니다.</td></tr>
   <tr><td class="c">3</td><td>가.에서 쪽지를 받는 디스코드 서버에는 다른 사람을 초대하지 않습니다.</td></tr>
   <tr><td class="c">4</td><td>나.에서 휴대전화는 쪽지를 기기 안에 저장합니다. 휴대전화에 화면 잠금을 설정합니다.</td></tr>
   <tr><td class="c">5</td><td>꿀메신저 앱의 「자료 옮기기 – 내보내기」로 만든 zip 파일은 암호화되지 않으며 쪽지 본문과 연락처가 그대로 들어 있습니다. 클라우드나 메신저에 올리지 않습니다.</td></tr>
@@ -110,7 +116,7 @@
   <tr><th style="width:8mm">순번</th><th style="width:22mm">하는 곳</th><th>하는 일</th><th style="width:52mm">되면 보이는 것</th></tr>
   <tr>
     <td class="c">1</td><td>교무실 PC</td>
-    <td>브라우저로 배포 화면(https://github.com/yoshi8867/cool-pass/releases/latest)을 엽니다. 「Assets」 아래의 CoolPass.exe를 눌러 받습니다.</td>
+    <td>브라우저로 배포 화면(<a class="url" href="https://github.com/yoshi8867/cool-pass/releases/latest">https://github.com/yoshi8867/cool-pass/releases/latest</a>)을 엽니다. 「Assets」 아래의 CoolPass.exe를 눌러 받습니다.</td>
     <td>다운로드 폴더에 CoolPass.exe가 생깁니다.</td>
   </tr>
   <tr>
@@ -136,7 +142,7 @@
   <tr>
     <td class="c">6</td><td>교무실 PC</td>
     <td>CoolPass.exe를 두 번 눌러 실행합니다. 「Windows의 PC 보호」 창이 뜨면 [추가 정보] → [실행]을 누릅니다.</td>
-    <td>「쿨패스 설정」 창이 열리고, 트레이(화면 오른쪽 아래 시계 옆)에 펭귄 아이콘(주황 점 붙음)이 생깁니다.</td>
+    <td>「쿨패스 설정」 창이 열리고, 트레이<sup class="fn" id="r11"><a href="#g11">11)</a></sup>(화면 오른쪽 아래 시계 옆)에 펭귄 아이콘(주황 점 붙음)이 생깁니다.</td>
   </tr>
   <tr>
     <td class="c">7</td><td>쿨패스 설정 창</td>
@@ -182,11 +188,11 @@
 <h2 id="reply">4. 회신도 되는 버전 설치하기 (꿀메신저, 복잡함)</h2>
 
 <h3>가. 구성</h3>
-<p>교무실 PC(쿨메신저 + 꿀메신저PC) ⇄ 본인의 중계 서버(Render) ⇄ 휴대전화(꿀메신저 앱)</p>
+<p>교무실 PC(쿨메신저 + 꿀메신저PC<sup class="fn" id="r12"><a href="#g12">12)</a></sup>) ⇄ 본인의 중계 서버(Render) ⇄ 휴대전화(꿀메신저 앱)</p>
 <ol class="plain">
   <li>1) 꿀메신저PC는 쿨메신저의 쪽지 저장 파일을 읽고, 발송·회신·전달·첨부 받기·조직도 읽기는 켜져 있는 쿨메신저 창을 통해 합니다.</li>
   <li>2) PC와 휴대전화 사이의 내용은 두 기기만 아는 열쇠로 암호화됩니다. 중계 서버는 암호문을 건네주기만 하고 저장하지 않습니다.</li>
-  <li>3) 중계 서버는 사람마다 따로 만듭니다. 본인의 깃헙 계정으로 이 저장소를 복사(포크)하고, 본인의 Render 계정에서 그 복사본으로 무료 서버를 엽니다.</li>
+  <li>3) 중계 서버는 사람마다 따로 만듭니다. 본인의 깃헙 계정으로 이 저장소를 복사(포크<sup class="fn" id="r13"><a href="#g13">13)</a></sup>)하고, 본인의 Render 계정에서 그 복사본으로 무료 서버를 엽니다.</li>
 </ol>
 
 <h3>나. 준비물</h3>
@@ -207,17 +213,17 @@
   <tr><th style="width:8mm">순번</th><th style="width:18mm">하는 곳</th><th>하는 일</th><th style="width:56mm">되면 보이는 것</th></tr>
   <tr>
     <td class="c">1</td><td>깃헙</td>
-    <td>https://github.com 에서 [Sign up]을 눌러 가입합니다. 이메일로 온 확인 번호를 넣습니다. 이미 계정이 있으면 로그인만 합니다.</td>
+    <td><a class="url" href="https://github.com">https://github.com</a> 에서 [Sign up]을 눌러 가입합니다. 이메일로 온 확인 번호를 넣습니다. 이미 계정이 있으면 로그인만 합니다.</td>
     <td>오른쪽 위에 본인 계정 그림이 보입니다.</td>
   </tr>
   <tr>
     <td class="c">2</td><td>깃헙</td>
-    <td>로그인한 채로 https://github.com/yoshi8867/cool-pass 를 엽니다. 오른쪽 위의 [Fork] → [Create fork]를 누릅니다.</td>
+    <td>로그인한 채로 <a class="url" href="https://github.com/yoshi8867/cool-pass">https://github.com/yoshi8867/cool-pass</a> 를 엽니다. 오른쪽 위의 [Fork] → [Create fork]를 누릅니다.</td>
     <td>주소가 github.com/(본인 아이디)/cool-pass 로 바뀌고, 위쪽에 「forked from yoshi8867/cool-pass」가 보입니다.</td>
   </tr>
   <tr>
     <td class="c">3</td><td>Render</td>
-    <td>https://render.com 에서 [Get Started](또는 Sign Up)를 누르고 [GitHub]으로 가입합니다. 깃헙이 Render에 권한을 줄지 물으면 승인합니다.</td>
+    <td><a class="url" href="https://render.com">https://render.com</a> 에서 [Get Started](또는 Sign Up)를 누르고 [GitHub]으로 가입합니다. 깃헙이 Render에 권한을 줄지 물으면 승인합니다.</td>
     <td>Render의 대시보드(Dashboard)가 열립니다.</td>
   </tr>
   <tr>
@@ -248,7 +254,7 @@
   <tr><th style="width:8mm">순번</th><th>하는 일</th><th style="width:60mm">되면 보이는 것</th></tr>
   <tr>
     <td class="c">1</td>
-    <td>휴대전화의 브라우저에서 배포 화면(https://github.com/yoshi8867/cool-pass/releases/latest)을 엽니다. 「Assets」 아래의 cooler-숫자.apk(약 57MB)를 누릅니다.</td>
+    <td>휴대전화의 브라우저에서 배포 화면(<a class="url" href="https://github.com/yoshi8867/cool-pass/releases/latest">https://github.com/yoshi8867/cool-pass/releases/latest</a>)을 엽니다. 「Assets」 아래의 cooler-숫자.apk(약 57MB)를 누릅니다.</td>
     <td>파일 내려받기가 시작되고, 끝나면 알림창에 파일 이름이 보입니다.</td>
   </tr>
   <tr>
@@ -279,7 +285,7 @@
   <tr>
     <td class="c">3</td>
     <td>쿨메신저가 켜져 있고 로그인되어 있는지 확인한 뒤, CoolerPC.exe를 두 번 눌러 실행합니다. 「Windows의 PC 보호」 창이 뜨면 [추가 정보] → [실행]을 누릅니다.</td>
-    <td>「꿀메신저PC 설정」 창이 열리고, 트레이에 흐린 펭귄 아이콘이 생깁니다.</td>
+    <td>「꿀메신저PC 설정」 창이 열리고, 트레이<sup class="fn"><a href="#g11">11)</a></sup>에 흐린 펭귄 아이콘이 생깁니다.</td>
   </tr>
   <tr>
     <td class="c">4</td>
@@ -467,19 +473,22 @@
 <h2>부록</h2>
 
 <h3>부록 1. 용어</h3>
+<p>본문에서 용어 뒤의 작은 파란 숫자를 누르면 이 표의 해당 줄로 옵니다. 줄 끝의 ↩ 를 누르면 본문으로 돌아갑니다.</p>
 <table>
-  <tr><th style="width:32mm">용어</th><th>뜻</th></tr>
-  <tr><td>교무실 PC</td><td>쿨메신저가 설치되어 있고 설치하는 사람이 로그인해 쓰는 윈도우 PC</td></tr>
-  <tr><td>배포 화면</td><td>https://github.com/yoshi8867/cool-pass/releases/latest — 설치 파일을 받는 곳</td></tr>
-  <tr><td>쿨패스</td><td>받은 쪽지를 디스코드로 전달하는 PC용 프로그램 (CoolPass.exe)</td></tr>
-  <tr><td>꿀메신저</td><td>안드로이드 휴대전화용 앱 (cooler-숫자.apk)</td></tr>
-  <tr><td>꿀메신저PC</td><td>교무실 PC에서 쿨메신저와 꿀메신저 앱을 잇는 PC용 프로그램 (CoolerPC.exe)</td></tr>
-  <tr><td>중계 서버</td><td>꿀메신저PC와 꿀메신저 앱 사이에서 암호문을 전달하는 인터넷 서버. 각자 본인의 Render 계정에 하나씩 만듭니다.</td></tr>
-  <tr><td>깃헙(GitHub)</td><td>프로그램 코드를 보관하는 인터넷 서비스. 중계 서버 코드를 본인 계정으로 복사해 오는 데 씁니다.</td></tr>
-  <tr><td>포크(Fork)</td><td>깃헙에서 남의 저장소를 본인 계정으로 복사하는 일</td></tr>
-  <tr><td>Render</td><td>중계 서버를 돌려 주는 인터넷 서비스. 무료 요금제를 씁니다.</td></tr>
-  <tr><td>연동</td><td>꿀메신저PC가 만든 열쇠를 QR로 휴대전화에 넘겨 두 기기를 짝짓는 일</td></tr>
-  <tr><td>트레이</td><td>윈도우 화면 오른쪽 아래, 시계 옆의 작은 아이콘 영역</td></tr>
+  <tr><th style="width:8mm">번호</th><th style="width:32mm">용어</th><th>뜻</th></tr>
+  <tr id="g1"><td class="c">1)</td><td>배포 화면</td><td><a class="url" href="https://github.com/yoshi8867/cool-pass/releases/latest">https://github.com/yoshi8867/cool-pass/releases/latest</a> — 설치 파일을 받는 곳 <a class="back" href="#r1" title="본문으로">↩</a></td></tr>
+  <tr id="g2"><td class="c">2)</td><td>교무실 PC</td><td>쿨메신저가 설치되어 있고 설치하는 사람이 로그인해 쓰는 윈도우 PC <a class="back" href="#r2" title="본문으로">↩</a></td></tr>
+  <tr id="g3"><td class="c">3)</td><td>쿨패스</td><td>받은 쪽지를 디스코드로 전달하는 PC용 프로그램 (CoolPass.exe) <a class="back" href="#r3" title="본문으로">↩</a></td></tr>
+  <tr id="g4"><td class="c">4)</td><td>꿀메신저</td><td>안드로이드 휴대전화용 앱 (cooler-숫자.apk) <a class="back" href="#r4" title="본문으로">↩</a></td></tr>
+  <tr id="g5"><td class="c">5)</td><td>디스코드(Discord)</td><td>채팅·알림용 인터넷 서비스와 앱. 쿨패스가 보낸 쪽지를 본인만 있는 디스코드 서버(대화방)에서 받아 봅니다. <a class="back" href="#r5" title="본문으로">↩</a></td></tr>
+  <tr id="g6"><td class="c">6)</td><td>깃헙(GitHub)</td><td>프로그램 코드를 보관하는 인터넷 서비스. 중계 서버 코드를 본인 계정으로 복사해 오는 데 씁니다. <a class="back" href="#r6" title="본문으로">↩</a></td></tr>
+  <tr id="g7"><td class="c">7)</td><td>Render</td><td>중계 서버를 돌려 주는 인터넷 서비스. 무료 요금제를 씁니다. <a class="back" href="#r7" title="본문으로">↩</a></td></tr>
+  <tr id="g8"><td class="c">8)</td><td>중계 서버</td><td>꿀메신저PC와 꿀메신저 앱 사이에서 암호문을 전달하는 인터넷 서버. 각자 본인의 Render 계정에 하나씩 만듭니다. <a class="back" href="#r8" title="본문으로">↩</a></td></tr>
+  <tr id="g9"><td class="c">9)</td><td>연동</td><td>꿀메신저PC가 만든 열쇠를 QR로 휴대전화에 넘겨 두 기기를 짝짓는 일 <a class="back" href="#r9" title="본문으로">↩</a></td></tr>
+  <tr id="g10"><td class="c">10)</td><td>웹훅(웹후크)</td><td>디스코드 대화방에 글을 올릴 수 있는 전용 주소. 이 주소를 아는 프로그램은 누구나 그 대화방에 글을 올릴 수 있으므로 열쇠처럼 다룹니다. <a class="back" href="#r10" title="본문으로">↩</a></td></tr>
+  <tr id="g11"><td class="c">11)</td><td>트레이</td><td>윈도우 화면 오른쪽 아래, 시계 옆의 작은 아이콘 영역 <a class="back" href="#r11" title="본문으로">↩</a></td></tr>
+  <tr id="g12"><td class="c">12)</td><td>꿀메신저PC</td><td>교무실 PC에서 쿨메신저와 꿀메신저 앱을 잇는 PC용 프로그램 (CoolerPC.exe) <a class="back" href="#r12" title="본문으로">↩</a></td></tr>
+  <tr id="g13"><td class="c">13)</td><td>포크(Fork)</td><td>깃헙에서 남의 저장소를 본인 계정으로 복사하는 일 <a class="back" href="#r13" title="본문으로">↩</a></td></tr>
 </table>
 
 <h3>부록 2. 중계 서버의 설정과 한도</h3>
